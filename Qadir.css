@@ -1,0 +1,39 @@
+body{
+display: flex;
+justify-content: center;
+align-items: center;
+text-align: center;
+background-color: aqua;
+flex-direction: column;
+}
+.heading{
+color: red;
+}
+.parent{
+    border:2px solid yellow
+}
+.box{
+background-color: aquamarine;
+color: aliceblue;
+height: 120px;
+width: 120px;
+margin: 10px;
+font-size: 30px;
+animation: Qadir 5s ease-in 1s infinite alternate ;
+}
+@keyframes Qadir {
+0%{transform: translateX(0px) rotateX(0deg);
+}  
+25%{
+transform: translateX(150px) rotateX(90deg);
+}
+50%{
+transform: translateY(150px) rotateX(180deg);
+}
+75%{
+transform: translateX(-150px) rotateX(270deg);
+}
+100%{
+transform: translateX(0px) rotateX(0deg);
+}
+}
